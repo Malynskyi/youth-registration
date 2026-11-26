@@ -1,0 +1,127 @@
+.event-program {
+    background: #f4eee3;
+    color: #24372d;
+    padding: 100px 24px;
+}
+
+.event-program__container {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.event-program__heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.event-program__heading span {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #99764c;
+}
+
+.event-program__heading h2 {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(34px, 5vw, 58px);
+    line-height: 1.15;
+    margin: 18px 0;
+}
+
+.event-program__heading p {
+    color: #697269;
+    font-size: 16px;
+}
+
+.event-program__timeline {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.event-program__item {
+    display: grid;
+    grid-template-columns: 65px 18px 1fr;
+    align-items: start;
+    column-gap: 22px;
+    position: relative;
+    min-height: 88px;
+    padding-bottom: 22px;
+}
+
+.event-program__item:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 95px;
+    top: 13px;
+    bottom: -1px;
+    width: 1px;
+    background: #d2c2a9;
+}
+
+.event-program__item time {
+    font-weight: 600;
+    color: #98764a;
+    font-variant-numeric: tabular-nums;
+}
+
+.event-program__dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #9a7950;
+    margin-top: 4px;
+    position: relative;
+    z-index: 1;
+}
+
+.event-program__item p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.event-program__participation {
+    margin-top: 45px;
+    padding: 28px;
+    border: 1px solid #d5c6b0;
+    border-radius: 12px;
+    background: #fbf7ef;
+    text-align: center;
+}
+
+.event-program__participation h3 {
+    margin: 0 0 12px;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.event-program__participation p {
+    margin: 0;
+    color: #647064;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .event-program {
+        padding: 75px 18px;
+    }
+
+    .event-program__heading {
+        margin-bottom: 45px;
+    }
+
+    .event-program__item {
+        grid-template-columns: 55px 12px 1fr;
+        gap: 12px;
+    }
+
+    .event-program__item:not(:last-child)::before {
+        left: 72px;
+    }
+
+    .event-program__item p {
+        font-size: 14px;
+    }
+}

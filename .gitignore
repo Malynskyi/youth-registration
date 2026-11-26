@@ -33,3 +33,7 @@ dist-ssr
 # Private keys
 *.pem
 *.key
+
+
+# Dependencies
+node_modules/

@@ -1,0 +1,121 @@
+.registration {
+    padding: 110px 24px;
+    min-height: 85vh;
+    background: #080b14;
+    color: #f8fafc;
+}
+
+.registration__container {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.registration__heading {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.registration__heading span {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #d9c49f;
+}
+
+.registration__heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 400;
+    margin: 18px 0;
+}
+
+.registration__heading p,
+.registration__notice {
+    color: #aeb8ce;
+}
+
+.registration__form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 40px;
+    border: 1px solid #30394f;
+    border-radius: 22px;
+    background: #141a2a;
+}
+
+.registration__row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.registration__form label {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.registration__form input {
+    width: 100%;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #384158;
+    border-radius: 10px;
+    background: #20283b;
+    color: white;
+    font: inherit;
+}
+
+.registration__form input:focus {
+    outline: 2px solid #a5b4fc;
+    outline-offset: 2px;
+}
+
+.registration__submit,
+.registration__success button {
+    margin-top: 12px;
+    padding: 17px;
+    border: none;
+    border-radius: 10px;
+    background: #e6d6b9;
+    color: #172039;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.registration__submit:hover,
+.registration__success button:hover {
+    background: #fff1d7;
+}
+
+.registration__notice {
+    margin: 0;
+    text-align: center;
+    font-size: 12px;
+}
+
+.registration__success {
+    text-align: center;
+    padding: 55px 25px;
+}
+
+.registration__success p {
+    color: #aeb8ce;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .registration {
+        padding: 75px 18px;
+    }
+
+    .registration__form {
+        padding: 24px;
+    }
+
+    .registration__row {
+        grid-template-columns: 1fr;
+    }
+}

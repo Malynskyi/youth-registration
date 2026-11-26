@@ -1,144 +1,251 @@
-* {
+/* =========================================
+   YOUTH REGISTRATION — GLOBAL STYLES
+   ========================================= */
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #f7f1e7;
+  background: #172820;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
-  background: #080b14;
-  color: white;
-  font-family: Inter, Arial, sans-serif;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #172820;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
 }
 
 button,
-input {
+input,
+textarea,
+select {
   font: inherit;
 }
 
-.page {
-  min-height: 100vh;
-  background: radial-gradient(circle at 20% 20%,
-      #1b2550,
-      #080b14 60%);
-}
-
-.header {
-  max-width: 1150px;
-  margin: auto;
-  padding: 35px 24px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
-
-.logo {
-  font-size: 27px;
-  font-weight: 900;
-}
-
-.logo span,
-.intro h1 span {
-  color: #a5b4fc;
-}
-
-.header>span {
-  color: #a5b4fc;
-  font-size: 11px;
-  letter-spacing: 2px;
-}
-
-.content {
-  max-width: 1150px;
-  margin: auto;
-  padding: 85px 24px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 70px;
-}
-
-.eyebrow {
-  color: #a5b4fc;
-  letter-spacing: 3px;
-  font-size: 12px;
-}
-
-.intro h1 {
-  font-size: clamp(42px, 5vw, 72px);
-  line-height: 1.12;
-  letter-spacing: -2px;
-}
-
-.intro>p:last-child,
-.subtitle,
-.success p {
-  color: #a0a9bc;
-  line-height: 1.7;
-}
-
-.form-card {
-  background: #141a2a;
-  border: 1px solid #30374d;
-  border-radius: 22px;
-  padding: 38px;
-}
-
-.form-card h2 {
-  margin-top: 0;
-}
-
-form {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-}
-
-label {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  font-size: 14px;
-}
-
-input {
-  padding: 14px;
-  border-radius: 9px;
-  border: 1px solid #384158;
-  background: #20283b;
-  color: white;
-  width: 100%;
-}
-
-input:focus {
-  outline: 2px solid #818cf8;
-}
-
 button {
-  padding: 16px;
-  border: none;
-  border-radius: 10px;
-  background: #6366f1;
-  color: white;
-  font-weight: bold;
   cursor: pointer;
 }
 
-button:hover {
-  background: #4f46e5;
+a {
+  -webkit-tap-highlight-color: transparent;
 }
 
-.success {
-  text-align: center;
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid #b49a72;
+  outline-offset: 3px;
 }
 
-@media (max-width: 800px) {
-  .content {
-    grid-template-columns: 1fr;
-    gap: 30px;
-    padding-top: 35px;
+/* =========================================
+     LANGUAGE SWITCHER
+     ========================================= */
+
+.language-switcher {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  padding: 6px;
+
+  border: 1px solid #506451;
+  border-radius: 999px;
+
+  background: rgba(23, 40, 32, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.language-switcher button {
+  min-width: 42px;
+  min-height: 40px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 12px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: transparent;
+  color: #e9ddc7;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.language-switcher button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.language-switcher button.active {
+  background: #e6d6b9;
+  color: #172820;
+}
+
+.language-switcher button.active:hover {
+  background: #f2e5ce;
+}
+
+/* =========================================
+     CONTACT NAVIGATION
+     ========================================= */
+
+.contact-nav {
+  position: fixed;
+  top: 24px;
+  right: 252px;
+  z-index: 1001;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 40px;
+  padding: 9px 18px;
+
+  border: 1px solid #b49a72;
+  border-radius: 999px;
+
+  background: #172820;
+  color: #f2ebdd;
+
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.contact-nav:hover {
+  background: #294332;
+  border-color: #e6d6b9;
+}
+
+#contact,
+#registration,
+#program {
+  scroll-margin-top: 24px;
+}
+
+/* =========================================
+     TABLET
+     ========================================= */
+
+@media (max-width: 768px) {
+  .language-switcher {
+    top: 14px;
+    right: 12px;
+    gap: 2px;
+    padding: 5px;
   }
 
-  .form-card {
-    padding: 24px;
+  .language-switcher button {
+    min-width: 37px;
+    min-height: 36px;
+    padding: 8px 9px;
+    font-size: 12px;
+  }
+
+  .contact-nav {
+    top: 18px;
+    right: 200px;
+    min-height: 36px;
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+     MOBILE
+     ========================================= */
+
+@media (max-width: 480px) {
+  .language-switcher {
+    top: 10px;
+    right: 8px;
+    gap: 0;
+    padding: 4px;
+  }
+
+  .language-switcher button {
+    min-width: 32px;
+    min-height: 34px;
+    padding: 7px 6px;
+    font-size: 11px;
+  }
+
+  .contact-nav {
+    top: 13px;
+    right: 165px;
+    min-height: 34px;
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+     SMALL MOBILE SCREENS
+     ========================================= */
+
+@media (max-width: 360px) {
+  .language-switcher button {
+    min-width: 29px;
+    padding: 6px 4px;
+    font-size: 10px;
+  }
+
+  .contact-nav {
+    right: 148px;
+    padding: 7px;
+    font-size: 10px;
+  }
+}
+
+/* =========================================
+     ACCESSIBILITY
+     ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .language-switcher button,
+  .contact-nav {
+    transition: none;
   }
 }

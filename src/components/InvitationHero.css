@@ -1,38 +1,47 @@
+/* ===== CHRISTMAS INVITATION ===== */
+
 .invitation-hero {
-    min-height: 100vh;
+    --forest: #172820;
+    --paper: #f7f1e7;
+    --gold: #a68a5b;
+
     min-height: 100svh;
     position: relative;
-    overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 110px 24px 85px;
-    background:
-        radial-gradient(ellipse at 50% 40%,
-            #263566 0%,
-            #10182e 45%,
-            #080b14 85%);
-    color: #fff;
+    padding: 42px 16px;
+    overflow: hidden;
+    background: var(--forest);
+    color: var(--paper);
 }
 
 .invitation-hero__inner {
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 40px;
+    justify-content: center;
+    gap: 22px;
     text-align: center;
-    width: 100%;
 }
 
-/* ENVELOPE */
+/* ===== RESPONSIVE ENVELOPE ===== */
 
 .envelope {
+    --envelope-width: min(96vw,
+            calc((100svh - 140px) * 0.96),
+            1180px);
+
     position: relative;
-    width: min(340px, 82vw);
-    aspect-ratio: 1.5;
-    margin-top: 75px;
-    perspective: 1000px;
-    filter: drop-shadow(0 25px 35px #0007);
+    width: var(--envelope-width);
+    aspect-ratio: 3 / 2;
+    flex-shrink: 0;
+
+    margin-top: calc(var(--envelope-width) * 0.34);
+
+    perspective: 1200px;
+    filter: drop-shadow(0 20px 25px #0003);
 }
 
 .envelope__back,
@@ -40,13 +49,15 @@
 .envelope__flap {
     position: absolute;
     inset: 0;
-    border-radius: 8px;
+    border-radius: 5px;
 }
 
 .envelope__back {
-    background: #d8deed;
     z-index: 1;
+    background: #e4d9c6;
 }
+
+/* ===== INVITATION CARD ===== */
 
 .envelope__card {
     position: absolute;
@@ -55,49 +66,53 @@
     left: 6%;
     width: 88%;
     height: 84%;
-    padding: 28px 12px;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 12px;
-    background: #fcfaf4;
-    color: #1e2942;
-    border: 1px solid #e9dfd1;
-    border-radius: 5px;
-    box-shadow: 0 6px 20px #0002;
+    gap: clamp(5px, 1vw, 12px);
+    padding: 12px;
 
-    animation: card-rise 1.2s ease 1.3s forwards;
+    background: var(--paper);
+    color: #25392c;
+    border: 1px solid #ded2c0;
+    border-radius: 5px;
+    box-shadow: 0 5px 16px #0002;
+
+    animation: card-rise 1.8s ease 2.5s both;
 }
 
 .envelope__card-icon {
-    font-size: 22px;
-    color: #aa8b58;
+    color: var(--gold);
+    font-size: clamp(16px, 2vw, 28px);
 }
 
 .envelope__card span {
-    font-size: 9px;
-    letter-spacing: 3px;
+    font-size: clamp(8px, 1vw, 12px);
+    letter-spacing: 2px;
 }
 
 .envelope__card h2 {
-    font-family: Georgia, serif;
-    font-size: clamp(20px, 5vw, 29px);
+    max-width: 100%;
     margin: 0;
-    letter-spacing: 1px;
+    font-family: Georgia, serif;
+    font-size: clamp(12px, 2.3vw, 29px);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
 }
 
 .envelope__card-line {
     width: 45px;
     height: 1px;
-    background: #b49a72;
+    background: var(--gold);
 }
+
+/* ===== ENVELOPE LAYERS ===== */
 
 .envelope__front {
     z-index: 3;
-    background: linear-gradient(135deg,
-            #c8d0e2,
-            #e7ebf4);
+    background: #eee4d2;
     clip-path: polygon(0 0,
             50% 45%,
             100% 0,
@@ -107,14 +122,13 @@
 
 .envelope__flap {
     z-index: 4;
-    background: #b6c2db;
+    background: #d6c8b2;
     clip-path: polygon(0 0,
             100% 0,
             50% 64%);
     transform-origin: top center;
     backface-visibility: hidden;
-
-    animation: flap-open 1s ease-in-out 0.5s forwards;
+    animation: flap-open 1.5s ease 1s both;
 }
 
 .envelope__seal {
@@ -123,23 +137,24 @@
     top: 36%;
     left: 50%;
     transform: translateX(-50%);
-    width: 45px;
-    height: 45px;
+
+    width: 42px;
+    height: 42px;
     display: grid;
     place-items: center;
+    border: 3px solid #9b6661;
     border-radius: 50%;
-    color: #fff7de;
-    background: #a68956;
-    border: 3px solid #c8ae7b;
 
-    animation: seal-hide 0.4s ease 0.6s forwards;
+    color: #fff7de;
+    background: #713d3d;
+    animation: seal-hide 0.5s ease 1s both;
 }
 
-/* ANIMATION */
+/* ===== ANIMATIONS ===== */
 
 @keyframes flap-open {
     from {
-        transform: rotateX(0deg);
+        transform: rotateX(0);
     }
 
     to {
@@ -164,16 +179,6 @@
     }
 }
 
-/* INVITATION TEXT */
-
-.invitation-hero__text {
-    max-width: 660px;
-    opacity: 0;
-    transform: translateY(20px);
-
-    animation: invitation-appear 0.9s ease 2.2s forwards;
-}
-
 @keyframes invitation-appear {
     to {
         opacity: 1;
@@ -181,28 +186,19 @@
     }
 }
 
-.invitation-hero__eyebrow {
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 4px;
-    color: #c7b38e;
+/* ===== BUTTON ===== */
+
+.invitation-hero__text {
+    opacity: 0;
+    transform: translateY(16px);
+    animation: invitation-appear 0.8s ease 3.5s forwards;
 }
 
-.invitation-hero__text h1 {
-    font-family: Georgia, serif;
-    font-size: clamp(35px, 5vw, 62px);
-    line-height: 1.16;
-    font-weight: 400;
-    letter-spacing: -1px;
-    margin: 20px 0;
-}
-
-.invitation-hero__description {
-    color: #b6bfd5;
-    font-size: 16px;
-    line-height: 1.8;
-    max-width: 500px;
-    margin: 0 auto 30px;
+.invitation-hero__eyebrow,
+.invitation-hero__text h1,
+.invitation-hero__description,
+.invitation-hero__scroll {
+    display: none;
 }
 
 .invitation-hero__button {
@@ -210,63 +206,72 @@
     align-items: center;
     justify-content: center;
     gap: 12px;
-    padding: 16px 30px;
-    border-radius: 100px;
-    background: #e6d6b9;
-    color: #172039;
+    padding: 14px 26px;
+
+    background: var(--paper);
+    color: var(--forest);
+    border-radius: 5px;
     text-decoration: none;
-    font-weight: 700;
-    transition: transform 0.2s, background 0.2s;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
 }
 
 .invitation-hero__button:hover {
-    transform: translateY(-3px);
-    background: #fff1d7;
+    background: #e5d7c2;
 }
 
-.invitation-hero__scroll {
-    position: absolute;
-    bottom: 24px;
-    color: #8d99b3;
-    font-size: 10px;
-    letter-spacing: 3px;
-}
-
-/* MOBILE */
+/* ===== MOBILE ===== */
 
 @media (max-width: 600px) {
     .invitation-hero {
-        padding: 75px 20px 65px;
-    }
-
-    .envelope {
-        margin-top: 70px;
+        padding: 75px 10px 30px;
     }
 
     .invitation-hero__inner {
-        gap: 28px;
+        gap: 22px;
     }
 
-    .invitation-hero__description {
-        font-size: 14px;
+    .envelope__card {
+        padding: 8px;
+        gap: 5px;
     }
 
-    .invitation-hero__scroll {
-        display: none;
+    .envelope__card h2 {
+        font-size: clamp(11px, 3.2vw, 18px);
+    }
+
+    .envelope__card-icon {
+        font-size: 18px;
+    }
+
+    .envelope__card span {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .envelope__seal {
+        width: 30px;
+        height: 30px;
+    }
+
+    .invitation-hero__button {
+        font-size: 13px;
+        padding: 12px 22px;
     }
 }
 
-/* ACCESSIBILITY */
+/* ===== REDUCED MOTION ===== */
 
 @media (prefers-reduced-motion: reduce) {
-    .envelope__card {
-        animation: none;
-        transform: translateY(-68%);
-    }
-
     .envelope__flap {
         animation: none;
         transform: rotateX(180deg);
+    }
+
+    .envelope__card {
+        animation: none;
+        transform: translateY(-68%);
     }
 
     .envelope__seal {
@@ -279,19 +284,5 @@
         animation: none;
         opacity: 1;
         transform: none;
-    }
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-#registration {
-    scroll-margin-top: 25px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
     }
 }

@@ -1,0 +1,45 @@
+.countdown {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 520px;
+    margin: 42px auto 0;
+    gap: 12px;
+}
+
+.countdown__item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    padding: 16px 8px;
+    border: 1px solid #d8cdbb;
+    border-radius: 8px;
+    background: #faf6ed;
+}
+
+.countdown__item strong {
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 4vw, 38px);
+    font-weight: 400;
+    color: #243b2b;
+    font-variant-numeric: tabular-nums;
+}
+
+.countdown__item span {
+    font-size: 11px;
+    color: #806a48;
+}
+
+@media (max-width: 480px) {
+    .countdown {
+        gap: 6px;
+    }
+
+    .countdown__item {
+        padding: 12px 4px;
+    }
+
+    .countdown__item span {
+        font-size: 10px;
+    }
+}
