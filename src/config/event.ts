@@ -1,3 +1,4 @@
+
 export type Language = "de" | "en" | "ru" | "uk";
 
 type EventContent = {
@@ -75,7 +76,7 @@ export const eventContent: Record<Language, EventContent> = {
         time: "11:00 Uhr",
         price: "40 €",
         location: "Jugendtreffen",
-        address: "",
+        address: "Fohlenweide 1, 36145 Hofbieber",
 
         aboutEyebrow: "GEMEINSAM ERLEBEN",
         aboutTitle: "Ein weihnachtliches Treffen, das verbindet.",
@@ -95,7 +96,7 @@ export const eventContent: Record<Language, EventContent> = {
         firstName: "Vorname *",
         lastName: "Nachname *",
         email: "E-Mail-Adresse *",
-        phone: "Telefonnummer *",
+        phone: "Telefonnummer",
         age: "Alter *",
         church: "Gemeinde / Jugendgruppe *",
         city: "Stadt *",
@@ -104,7 +105,7 @@ export const eventContent: Record<Language, EventContent> = {
         firstNamePlaceholder: "Dein Vorname",
         lastNamePlaceholder: "Dein Nachname",
         emailPlaceholder: "name@example.com",
-        phonePlaceholder: "+49 123 456789",
+        phonePlaceholder: "+49 123 456789 (optional)",
         agePlaceholder: "18",
         churchPlaceholder: "Deine Gemeinde",
         cityPlaceholder: "Deine Stadt",
@@ -112,11 +113,11 @@ export const eventContent: Record<Language, EventContent> = {
 
         submitButton: "Jetzt anmelden →",
         formNotice:
-            "Testmodus: Es werden noch keine Daten gespeichert.",
+            "Teilnahmebeitrag: 40 € pro Person. Bitte bis zum 21.12.2026 bezahlen.",
 
         successTitle: "Vielen Dank! 🎉",
         successDescription:
-            "Das Testformular wurde ausgefüllt. Deine Anmeldung wurde noch nicht gespeichert.",
+            "Deine Anmeldung wurde erfolgreich gespeichert. Wir freuen uns auf dich!",
         backToForm: "Zurück zum Formular",
 
         scrollText: "NACH UNTEN SCROLLEN ↓",
@@ -138,7 +139,7 @@ export const eventContent: Record<Language, EventContent> = {
         time: "11:00 AM",
         price: "€40",
         location: "Youth Gathering",
-        address: "",
+        address: "Fohlenweide 1, 36145 Hofbieber",
 
         aboutEyebrow: "EXPERIENCE TOGETHER",
         aboutTitle: "A Christmas event that brings people together.",
@@ -158,7 +159,7 @@ export const eventContent: Record<Language, EventContent> = {
         firstName: "First name *",
         lastName: "Last name *",
         email: "Email address *",
-        phone: "Phone number *",
+        phone: "Phone number",
         age: "Age *",
         church: "Church / Youth group *",
         city: "City *",
@@ -167,7 +168,7 @@ export const eventContent: Record<Language, EventContent> = {
         firstNamePlaceholder: "Your first name",
         lastNamePlaceholder: "Your last name",
         emailPlaceholder: "name@example.com",
-        phonePlaceholder: "+44 123 456789",
+        phonePlaceholder: "+44 123 456789 (optional)",
         agePlaceholder: "18",
         churchPlaceholder: "Your church",
         cityPlaceholder: "Your city",
@@ -175,11 +176,11 @@ export const eventContent: Record<Language, EventContent> = {
 
         submitButton: "Register now →",
         formNotice:
-            "Test mode: No data is being saved yet.",
+            "Participation fee: €40 per person. Please pay by 21 December 2026.",
 
         successTitle: "Thank you! 🎉",
         successDescription:
-            "The test form has been completed. Your registration has not been saved yet.",
+            "Your registration has been successfully saved. We look forward to seeing you!",
         backToForm: "Back to form",
 
         scrollText: "SCROLL DOWN ↓",
@@ -201,7 +202,7 @@ export const eventContent: Record<Language, EventContent> = {
         time: "11:00",
         price: "40 €",
         location: "Молодёжная встреча",
-        address: "",
+        address: "Fohlenweide 1, 36145 Hofbieber",
 
         aboutEyebrow: "ПРОВЕДЁМ ВРЕМЯ ВМЕСТЕ",
         aboutTitle: "Рождественская встреча, которая объединяет.",
@@ -221,7 +222,7 @@ export const eventContent: Record<Language, EventContent> = {
         firstName: "Имя *",
         lastName: "Фамилия *",
         email: "Электронная почта *",
-        phone: "Телефон *",
+        phone: "Телефон",
         age: "Возраст *",
         church: "Церковь / Молодёжная группа *",
         city: "Город *",
@@ -230,7 +231,7 @@ export const eventContent: Record<Language, EventContent> = {
         firstNamePlaceholder: "Твоё имя",
         lastNamePlaceholder: "Твоя фамилия",
         emailPlaceholder: "name@example.com",
-        phonePlaceholder: "+49 123 456789",
+        phonePlaceholder: "+49 123 456789 (необязательно)",
         agePlaceholder: "18",
         churchPlaceholder: "Название церкви",
         cityPlaceholder: "Твой город",
@@ -238,14 +239,14 @@ export const eventContent: Record<Language, EventContent> = {
 
         submitButton: "Зарегистрироваться →",
         formNotice:
-            "Тестовый режим: данные пока не сохраняются.",
+            "Взнос за участие — 40 € с человека. Просьба оплатить до 21.12.2026.",
 
         successTitle: "Спасибо! 🎉",
         successDescription:
-            "Тестовая форма заполнена. Регистрация пока ещё не сохранена.",
+            "Твоя регистрация успешно сохранена. Будем рады видеть тебя!",
         backToForm: "Назад к форме",
 
-        scrollText: "ПРОКРУТИТЕ ВНИЗ ↓",
+        scrollText: "ПРОКРУТИ ВНИЗ ↓",
     },
 
     uk: {
@@ -265,7 +266,7 @@ export const eventContent: Record<Language, EventContent> = {
         time: "11:00",
         price: "40 €",
         location: "Молодіжна зустріч",
-        address: "",
+        address: "Fohlenweide 1, 36145 Hofbieber",
 
         aboutEyebrow: "РІЗДВО 2026",
         aboutTitle: "Народжений, щоб Спасати!",
@@ -296,7 +297,7 @@ export const eventContent: Record<Language, EventContent> = {
         firstNamePlaceholder: "Твоє ім'я",
         lastNamePlaceholder: "Твоє прізвище",
         emailPlaceholder: "name@example.com",
-        phonePlaceholder: "+380 98 123 4567",
+        phonePlaceholder: "+380 98 123 4567 (необов'язково)",
         agePlaceholder: "18",
         churchPlaceholder: "Назва церкви",
         cityPlaceholder: "Твоє місто",
@@ -304,15 +305,13 @@ export const eventContent: Record<Language, EventContent> = {
 
         submitButton: "Зареєструватися →",
         formNotice:
-            "Матеріальний внесок — 40 € з особи. " +
-            "Прохання передати кошти до 21.12.2026.",
+            "Внесок за участь — 40 € з особи. Просимо сплатити до 21.12.2026.",
 
         successTitle: "Дякуємо! 🎉",
         successDescription:
-            "Твою заявку успішно отримано.",
+            "Твою реєстрацію успішно збережено. З нетерпінням чекаємо на тебе!",
         backToForm: "Повернутися до форми",
 
         scrollText: "ГОРТАЙ НИЖЧЕ ↓",
     },
-
 };
