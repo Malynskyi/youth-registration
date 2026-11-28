@@ -1,11 +1,10 @@
+/* ===== EVENT DETAILS SECTION ===== */
+
 .event-details {
     position: relative;
     padding: 120px 24px;
-    background:
-        radial-gradient(ellipse at 50% 100%,
-            #202c50 0%,
-            #0b1020 65%);
-    color: #f8f7f4;
+    background: #f2ebdd;
+    color: #243329;
     text-align: center;
 }
 
@@ -14,8 +13,10 @@
     margin: 0 auto;
 }
 
+/* ===== HEADING ===== */
+
 .event-details__eyebrow {
-    color: #d9c49f;
+    color: #8b6d43;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 4px;
@@ -33,36 +34,46 @@
 .event-details__heading p {
     max-width: 580px;
     margin: 0 auto;
-    color: #aeb8ce;
+    color: #686a60;
     font-size: 17px;
     line-height: 1.9;
 }
 
+/* ===== DETAILS GRID ===== */
+
 .event-details__grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
     margin-top: 65px;
 }
+
+/* ===== DETAIL CARDS ===== */
 
 .event-details__card {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 16px;
-    padding: 42px 20px;
-    border: 1px solid #38425a;
+    justify-content: center;
+    gap: 14px;
+    min-width: 0;
+    padding: 38px 16px;
+    border: 1px solid #d8cdbb;
     border-radius: 20px;
-    background: #ffffff08;
+    background: #faf6ed;
+    color: #243329;
+    text-align: center;
     backdrop-filter: blur(10px);
     transition:
         transform 0.3s ease,
-        border-color 0.3s ease;
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
 .event-details__card:hover {
     transform: translateY(-6px);
-    border-color: #d9c49f;
+    border-color: #b89b72;
+    box-shadow: 0 12px 30px rgba(31, 46, 36, 0.08);
 }
 
 .event-details__icon {
@@ -70,20 +81,54 @@
 }
 
 .event-details__label {
-    color: #b9a783;
+    color: #806a48;
     font-size: 11px;
+    font-weight: 600;
     letter-spacing: 3px;
 }
 
 .event-details__card strong {
-    font-size: 20px;
+    font-size: 19px;
+    line-height: 1.4;
     overflow-wrap: anywhere;
 }
 
-.event-details__address {
-    color: #aeb8ce;
-    margin-top: 22px;
+/* ===== CLICKABLE LOCATION CARD ===== */
+
+.event-details__card--location {
+    text-decoration: none;
+    cursor: pointer;
 }
+
+.event-details__card--location:hover {
+    border-color: #99764c;
+}
+
+.event-details__card--location:focus-visible {
+    outline: 3px solid #99764c;
+    outline-offset: 4px;
+}
+
+.event-details__location-address {
+    color: #686a60;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.event-details__location-action {
+    margin-top: 6px;
+    color: #8b6d43;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.event-details__card--location:hover .event-details__location-action {
+    text-decoration: underline;
+}
+
+/* ===== REGISTRATION BUTTON ===== */
 
 .event-details__button {
     display: inline-flex;
@@ -92,8 +137,8 @@
     margin-top: 60px;
     padding: 17px 34px;
     border-radius: 100px;
-    background: #e6d6b9;
-    color: #172039;
+    background: #243b2b;
+    color: #fffaf0;
     font-weight: 700;
     text-decoration: none;
     transition:
@@ -103,7 +148,15 @@
 
 .event-details__button:hover {
     transform: translateY(-3px);
-    background: #fff1d7;
+    background: #385441;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 900px) {
+    .event-details__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 @media (max-width: 700px) {
@@ -120,7 +173,13 @@
     .event-details__card {
         padding: 30px 20px;
     }
+
+    .event-details__button {
+        margin-top: 45px;
+    }
 }
+
+/* ===== ACCESSIBILITY ===== */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -133,37 +192,4 @@
     .event-details__button:hover {
         transform: none;
     }
-}
-
-
-.event-details {
-    background: #f2ebdd;
-    color: #243329;
-}
-
-.event-details__eyebrow {
-    color: #8b6d43;
-}
-
-.event-details__heading p,
-.event-details__address {
-    color: #686a60;
-}
-
-.event-details__card {
-    background: #faf6ed;
-    border-color: #d8cdbb;
-}
-
-.event-details__label {
-    color: #806a48;
-}
-
-.event-details__button {
-    background: #243b2b;
-    color: #fffaf0;
-}
-
-.event-details__button:hover {
-    background: #385441;
 }
