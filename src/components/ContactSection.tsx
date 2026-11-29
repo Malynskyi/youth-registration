@@ -11,8 +11,8 @@ const contactContent = {
         eyebrow: "KONTAKT & INFORMATIONEN",
         title: "Wir freuen uns auf dich.",
         description:
-            "Bei Fragen zum Teilnahmebeitrag kannst du dich an Bruder Mykola wenden.",
-        person: "Bruder Mykola",
+            "Bei Fragen zum Teilnahmebeitrag kannst du dich an  Mykola wenden.",
+        person: "Mykola",
         role: "Ansprechpartner für den Teilnahmebeitrag",
         priceLabel: "Teilnahmebeitrag",
         deadlineLabel: "Bitte bezahlen bis",
@@ -26,8 +26,8 @@ const contactContent = {
         eyebrow: "CONTACT & INFORMATION",
         title: "We look forward to seeing you.",
         description:
-            "For questions about the participation fee, please contact Brother Mykola.",
-        person: "Brother Mykola",
+            "For questions about the participation fee, please contact  Mykola.",
+        person: "Mykola",
         role: "Participation fee coordinator",
         priceLabel: "Participation fee",
         deadlineLabel: "Please pay by",
@@ -41,8 +41,8 @@ const contactContent = {
         eyebrow: "КОНТАКТЫ И ИНФОРМАЦИЯ",
         title: "Будем рады тебя видеть.",
         description:
-            "По вопросам передачи взноса обращайся к брату Николаю.",
-        person: "Брат Николай",
+            "По вопросам передачи взноса обращайся к Николаю.",
+        person: "Николай",
         role: "Ответственный за сбор средств",
         priceLabel: "Стоимость участия",
         deadlineLabel: "Просьба передать средства до",
@@ -56,8 +56,8 @@ const contactContent = {
         eyebrow: "КОНТАКТИ ТА ІНФОРМАЦІЯ",
         title: "Будемо раді тебе бачити!",
         description:
-            "З питань матеріального збору звертайся до брата Миколи.",
-        person: "Брат Микола",
+            "З питань матеріального збору звертайся до Миколи.",
+        person: "Микола",
         role: "Відповідальний за збір фінансів",
         priceLabel: "Матеріальний збір",
         deadlineLabel: "Прохання передати кошти до",
