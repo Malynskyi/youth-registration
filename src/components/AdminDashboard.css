@@ -328,3 +328,83 @@
         flex-direction: column;
     }
 }
+
+
+/* Mobile participant cards */
+@media (max-width: 700px) {
+    .dashboard__table-scroll {
+        overflow: visible;
+    }
+
+    .dashboard__table {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .dashboard__table thead {
+        display: none;
+    }
+
+    .dashboard__table tbody {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .dashboard__table tbody tr {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 18px;
+        border: 1px solid #e3d5c1;
+        border-radius: 16px;
+        background: #fffaf2;
+    }
+
+    .dashboard__table tbody td {
+        display: block;
+        width: 100%;
+        padding: 0;
+        border: none;
+        overflow-wrap: anywhere;
+        white-space: normal;
+    }
+
+    .dashboard__table tbody td:first-child {
+        font-size: 18px;
+        color: #263b2e;
+    }
+
+    .dashboard__table tbody td:nth-child(2) {
+        font-size: 13px;
+    }
+
+    .dashboard__table tbody td:nth-child(3)::before {
+        content: "Age: ";
+        font-weight: 600;
+        color: #69746a;
+    }
+
+    .dashboard__table tbody td:nth-child(4)::before {
+        content: "City / Church: ";
+        font-weight: 600;
+        color: #69746a;
+    }
+
+    .dashboard__table tbody td:nth-child(5)::before {
+        content: "Registered: ";
+        font-weight: 600;
+        color: #69746a;
+    }
+
+    .dashboard__table tbody td:last-child {
+        margin-top: 8px;
+    }
+
+    .dashboard__delete {
+        width: 100%;
+        min-height: 44px;
+    }
+}
