@@ -155,3 +155,73 @@
         gap: 12px;
     }
 }
+
+
+/* Contact buttons */
+
+.contact-section__actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+    margin-top: 16px;
+}
+
+.contact-section__whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 46px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    background: #258c60;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.contact-section__whatsapp:hover {
+    background: #1b704b;
+    transform: translateY(-2px);
+}
+
+.contact-section__whatsapp:focus-visible {
+    outline: 3px solid #a0dfbb;
+    outline-offset: 3px;
+}
+
+.contact-section__developer {
+    margin: 28px 0 0;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    opacity: 0.5;
+}
+
+@media (max-width: 600px) {
+    .contact-section__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contact-section__actions a {
+        width: 100%;
+        min-height: 46px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .contact-section__developer {
+        font-size: 10px;
+        margin-top: 24px;
+    }
+}
