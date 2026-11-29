@@ -37,3 +37,8 @@ dist-ssr
 
 # Dependencies
 node_modules/
+
+
+# Admin security
+admin-cookies.txt
+server/hash-password.js

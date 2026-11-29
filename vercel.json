@@ -1,0 +1,12 @@
+{
+    "rewrites": [
+        {
+            "source": "/api/admin/:path*",
+            "destination": "https://youth-registration.onrender.com/api/admin/:path*"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}

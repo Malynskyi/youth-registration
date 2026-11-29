@@ -75,8 +75,8 @@ export const eventContent: Record<Language, EventContent> = {
         date: "26.12.2026",
         time: "11:00 Uhr",
         price: "40 €",
-        location: "Jugendtreffen",
-        address: "Fohlenweide 1, 36145 Hofbieber",
+        location: "Fohlenweide 1",
+        address: "36145 Hofbieber, Deutschland",
 
         aboutEyebrow: "GEMEINSAM ERLEBEN",
         aboutTitle: "Ein weihnachtliches Treffen, das verbindet.",
@@ -138,8 +138,8 @@ export const eventContent: Record<Language, EventContent> = {
         date: "26.12.2026",
         time: "11:00 AM",
         price: "€40",
-        location: "Youth Gathering",
-        address: "Fohlenweide 1, 36145 Hofbieber",
+        location: "Fohlenweide 1",
+        address: "36145 Hofbieber, Deutschland",
 
         aboutEyebrow: "EXPERIENCE TOGETHER",
         aboutTitle: "A Christmas event that brings people together.",
@@ -201,8 +201,8 @@ export const eventContent: Record<Language, EventContent> = {
         date: "26.12.2026",
         time: "11:00",
         price: "40 €",
-        location: "Молодёжная встреча",
-        address: "Fohlenweide 1, 36145 Hofbieber",
+        location: "Fohlenweide 1",
+        address: "36145 Hofbieber, Deutschland",
 
         aboutEyebrow: "ПРОВЕДЁМ ВРЕМЯ ВМЕСТЕ",
         aboutTitle: "Рождественская встреча, которая объединяет.",
@@ -265,8 +265,8 @@ export const eventContent: Record<Language, EventContent> = {
         date: "26.12.2026",
         time: "11:00",
         price: "40 €",
-        location: "Молодіжна зустріч",
-        address: "Fohlenweide 1, 36145 Hofbieber",
+        location: "Fohlenweide 1",
+        address: "36145 Hofbieber, Deutschland",
 
         aboutEyebrow: "РІЗДВО 2026",
         aboutTitle: "Народжений, щоб Спасати!",
