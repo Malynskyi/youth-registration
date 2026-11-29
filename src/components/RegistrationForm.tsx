@@ -74,6 +74,13 @@ const messages = {
     },
 };
 
+const duplicateMessages: Record<Language, string> = {
+    de: "Du bist bereits angemeldet! Mit dieser E-Mail-Adresse wurde bereits eine Anmeldung erstellt.",
+    en: "You are already registered! This email address has already been used for registration.",
+    ru: "Ты уже зарегистрирован! Этот адрес электронной почты уже использовался для регистрации.",
+    uk: "Ти вже зареєстрований! Цю електронну адресу вже використано для реєстрації.",
+};
+
 function RegistrationForm({ lang }: RegistrationFormProps) {
     const [submitted, setSubmitted] = useState(false);
     const [loading, setLoading] = useState(false);
@@ -222,6 +229,15 @@ function RegistrationForm({ lang }: RegistrationFormProps) {
                     body: JSON.stringify(registration),
                 }
             );
+
+            if (response.status === 409) {
+                const result = await response.json();
+
+                if (result.error === "ALREADY_REGISTERED") {
+                    setError(duplicateMessages[lang]);
+                    return;
+                }
+            }
 
             if (!response.ok) {
                 throw new Error(`HTTP ${response.status}`);

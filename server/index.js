@@ -107,7 +107,25 @@ app.post("/api/registrations", async (req, res) => {
         });
 
     } catch (error) {
-        console.error("Registration database error:", error.code);
+
+        // Duplicate email
+        if (
+            error.code === "23505" &&
+            error.constraint === "registrations_unique_email"
+        ) {
+            return res.status(409).json({
+                success: false,
+                error: "ALREADY_REGISTERED",
+            });
+        }
+
+        // Other database errors
+
+        console.error("Registration database error:", {
+            code: error.code,
+            constraint: error.constraint,
+            message: error.message,
+        });
 
         return res.status(500).json({
             success: false,
