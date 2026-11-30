@@ -144,7 +144,7 @@ function ContactSection({ lang }: ContactSectionProps) {
 
                     <div>
                         <span>{t.deadlineLabel}</span>
-                        <strong>21.12.2026</strong>
+                        <strong>15.12.2026</strong>
                     </div>
                 </div>
 

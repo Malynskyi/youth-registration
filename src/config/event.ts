@@ -73,7 +73,7 @@ export const eventContent: Record<Language, EventContent> = {
         registrationButton: "Zur Anmeldung",
 
         date: "26.12.2026",
-        time: "11:00 Uhr",
+        time: "09:30 Uhr",
         price: "40 €",
         location: "Fohlenweide 1",
         address: "36145 Hofbieber, Deutschland",
@@ -113,7 +113,7 @@ export const eventContent: Record<Language, EventContent> = {
 
         submitButton: "Jetzt anmelden →",
         formNotice:
-            "Teilnahmebeitrag: 40 € pro Person. Bitte bis zum 21.12.2026 bezahlen.",
+            "Teilnahmebeitrag: 40 € pro Person. Bitte bis zum 15.12.2026 bezahlen.",
 
         successTitle: "Vielen Dank! 🎉",
         successDescription:
@@ -136,7 +136,7 @@ export const eventContent: Record<Language, EventContent> = {
         registrationButton: "Register now",
 
         date: "26.12.2026",
-        time: "11:00 AM",
+        time: "9:30 AM",
         price: "€40",
         location: "Fohlenweide 1",
         address: "36145 Hofbieber, Deutschland",
@@ -176,7 +176,7 @@ export const eventContent: Record<Language, EventContent> = {
 
         submitButton: "Register now →",
         formNotice:
-            "Participation fee: €40 per person. Please pay by 21 December 2026.",
+            "Participation fee: €40 per person. Please pay by 15 December 2026.",
 
         successTitle: "Thank you! 🎉",
         successDescription:
@@ -199,7 +199,7 @@ export const eventContent: Record<Language, EventContent> = {
         registrationButton: "Перейти к регистрации",
 
         date: "26.12.2026",
-        time: "11:00",
+        time: "09:30",
         price: "40 €",
         location: "Fohlenweide 1",
         address: "36145 Hofbieber, Deutschland",
@@ -239,7 +239,7 @@ export const eventContent: Record<Language, EventContent> = {
 
         submitButton: "Зарегистрироваться →",
         formNotice:
-            "Взнос за участие — 40 € с человека. Просьба оплатить до 21.12.2026.",
+            "Взнос за участие — 40 € с человека. Просьба оплатить до 15.12.2026.",
 
         successTitle: "Спасибо! 🎉",
         successDescription:
@@ -263,7 +263,7 @@ export const eventContent: Record<Language, EventContent> = {
         registrationButton: "Зареєструватися",
 
         date: "26.12.2026",
-        time: "11:00",
+        time: "09:30",
         price: "40 €",
         location: "Fohlenweide 1",
         address: "36145 Hofbieber, Deutschland",
@@ -305,7 +305,7 @@ export const eventContent: Record<Language, EventContent> = {
 
         submitButton: "Зареєструватися →",
         formNotice:
-            "Внесок за участь — 40 € з особи. Просимо сплатити до 21.12.2026.",
+            "Внесок за участь — 40 € з особи. Просимо сплатити до 15.12.2026.",
 
         successTitle: "Дякуємо! 🎉",
         successDescription:
@@ -314,4 +314,139 @@ export const eventContent: Record<Language, EventContent> = {
 
         scrollText: "ГОРТАЙ НИЖЧЕ ↓",
     },
+};
+
+// ==========================================
+// CHRISTMAS EVENT SCHEDULE
+// ==========================================
+
+export type ScheduleItem = {
+    time: string;
+    title: string;
+};
+
+export const eventSchedule: Record<Language, ScheduleItem[]> = {
+    de: [
+        {
+            time: "09:30",
+            title: "Ankunft der Jugendlichen",
+        },
+        {
+            time: "10:00",
+            title: "Frühstück und allgemeine Informationen",
+        },
+        {
+            time: "11:00",
+            title: "Weihnachtlicher Jugendgottesdienst",
+        },
+        {
+            time: "14:30",
+            title: "Mittagessen und Gemeinschaft",
+        },
+        {
+            time: "16:00",
+            title: "Festliches Programm und Gemeinschaft",
+        },
+        {
+            time: "18:30",
+            title: "Rückblick, Dank an Gott und Abschlussgebet",
+        },
+        {
+            time: "19:00",
+            title: "Festliches Abendessen und Abreise",
+        },
+    ],
+
+    en: [
+        {
+            time: "09:30",
+            title: "Youth arrival and gathering",
+        },
+        {
+            time: "10:00",
+            title: "Breakfast and general information",
+        },
+        {
+            time: "11:00",
+            title: "Christmas youth service",
+        },
+        {
+            time: "14:30",
+            title: "Lunch and fellowship",
+        },
+        {
+            time: "16:00",
+            title: "Festive program and fellowship",
+        },
+        {
+            time: "18:30",
+            title: "Closing reflections, thanksgiving to God and final prayer",
+        },
+        {
+            time: "19:00",
+            title: "Festive dinner and departure",
+        },
+    ],
+
+    ru: [
+        {
+            time: "09:30",
+            title: "Сбор молодёжи",
+        },
+        {
+            time: "10:00",
+            title: "Завтрак и общая информация",
+        },
+        {
+            time: "11:00",
+            title: "Рождественское молодёжное служение",
+        },
+        {
+            time: "14:30",
+            title: "Обед и общение",
+        },
+        {
+            time: "16:00",
+            title: "Праздничная программа и общение",
+        },
+        {
+            time: "18:30",
+            title: "Подведение итогов, благодарение Богу и заключительная молитва",
+        },
+        {
+            time: "19:00",
+            title: "Праздничный ужин и отъезд молодёжи",
+        },
+    ],
+
+    uk: [
+        {
+            time: "09:30",
+            title: "Збір молоді",
+        },
+        {
+            time: "10:00",
+            title: "Сніданок та загальна інформація",
+        },
+        {
+            time: "11:00",
+            title: "Різдвяне молодіжне служіння",
+        },
+        {
+            time: "14:30",
+            title: "Обід та спілкування",
+        },
+        {
+            time: "16:00",
+            title: "Святкова програма, спілкування",
+        },
+        {
+            time: "18:30",
+            title: "Підведення підсумків, подяка Богові та завершальна молитва",
+        },
+        {
+            time: "19:00",
+            title: "Святкова вечеря та від'їзд молоді",
+        },
+    ],
 };
