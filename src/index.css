@@ -249,3 +249,55 @@ input:focus-visible {
     transition: none;
   }
 }
+
+
+
+/* Registration closed section */
+
+.registration-closed {
+  padding: 90px 20px;
+  background: #f5efe4;
+}
+
+.registration-closed__content {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 65px 40px;
+  border: 1px solid #ded0ba;
+  border-radius: 24px;
+  background: #fffaf2;
+  text-align: center;
+}
+
+.registration-closed__icon {
+  display: block;
+  margin-bottom: 22px;
+  color: #b69a67;
+  font-size: 46px;
+}
+
+.registration-closed h2 {
+  margin: 0 0 22px;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: 400;
+  color: #293f32;
+}
+
+.registration-closed p {
+  max-width: 590px;
+  margin: 0 auto;
+  color: #697568;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .registration-closed {
+    padding: 55px 16px;
+  }
+
+  .registration-closed__content {
+    padding: 45px 22px;
+  }
+}
